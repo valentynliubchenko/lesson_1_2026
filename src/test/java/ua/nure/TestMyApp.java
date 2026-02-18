@@ -36,4 +36,10 @@ public class TestMyApp {
         Assertions.assertEquals(0, App.sum(-200,-300));
     }
 
+    @Test
+    public void testSumLess2() {
+        String s = "Hello World";
+        Assertions.assertEquals(0, App.sum(-200,-300));
+    }
+
 }
